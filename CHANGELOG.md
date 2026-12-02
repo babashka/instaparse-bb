@@ -2,6 +2,10 @@
 
 [instaparse-bb](https://github.com/babashka/instaparse-bb): Use [instaparse](https://github.com/Engelberg/instaparse) from babashka
 
+## Unreleased
+
+- Ship the pod manifest on the classpath
+
 ## 0.0.7
 
 - Bump pod to 0.0.7
